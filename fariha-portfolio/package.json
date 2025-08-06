@@ -1,0 +1,30 @@
+{
+  "name": "fariha-tambitkar-portfolio",
+  "version": "1.0.0",
+  "description": "A responsive portfolio website for Fariha Tambitkar, Software Developer",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx live-server --port=3000",
+    "build": "echo 'Static HTML/CSS/JS portfolio - no build process needed'",
+    "dev": "npx live-server --port=3000 --watch=."
+  },
+  "keywords": [
+    "portfolio",
+    "software-developer",
+    "responsive",
+    "html",
+    "css",
+    "javascript",
+    "fariha-tambitkar"
+  ],
+  "author": "Fariha Tambitkar <farihatambitkar@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fariha036/portfolio"
+  },
+  "homepage": "https://fariha036.github.io/portfolio",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}
